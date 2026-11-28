@@ -1,5 +1,15 @@
 # Contributing to GuardEx
 
+## Table of Contents
+- [Getting Started](#getting-started)
+- [How to Contribute](#how-to-contribute)
+- [Code Style](#code-style)
+- [Commit Messages](#commit-messages)
+- [Project Structure](#project-structure)
+- [Branch Strategy](#branch-strategy)
+- [Security](#security)
+- [License](#license)
+
 Thank you for considering contributing to GuardEx! This document provides guidelines for contributing to the project.
 
 ## Getting Started
